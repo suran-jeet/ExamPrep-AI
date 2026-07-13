@@ -11,7 +11,7 @@
 
 ## 📌 Overview
 
-ExamPrep AI is a local-first educational application designed to turn long PDF study material into structured, interactive revision tools. Instead of reading notes passively, students can generate summaries, MCQs, question banks, flashcards, terminology lists, study guides, revision sheets, and study plans from a single uploaded PDF.
+ExamPrep AI is a local-first educational application designed to turn long PDF study material into structured, interactive revision tools. Instead of reading notes passively, students can generate summaries, MCQs, question banks, flashcards, terminology lists, study guides, revision sheets, and study plans from a single uploaded PDF..
 
 The project solves a common exam-preparation problem: students often have large notes but limited time to convert them into practice material. ExamPrep AI extracts text from PDFs, sends the material to a selected AI provider, validates the response as structured JSON, and renders the result as learner-friendly interfaces rather than raw AI text.
 
